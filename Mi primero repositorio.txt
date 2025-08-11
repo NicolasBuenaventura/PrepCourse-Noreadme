@@ -1,3 +1,8 @@
 Nicolas Buenaventura
 
 Hola Mundo
+Codigos comunes: ls -a (para ver archivos ocultos) desde terminal puedo dar mode "archivo.txt" para abrir este archivo en vs code que es el editor que tengo agregado. 
+Codigos de git: git init (inicia a codificar en git) y crea un repositorio vacio.
+git add plus el archivo que quiero anadir al tracker. Puedo evitar hacer esto por cada file usando git add espacio punto. Con precaucion para no agregar cosas que no resultan pertinentes. 
+git commit -m plus un comentario para dicho commit, para crear the actual commit. 
+Luego git log me muestra creacion hora, user y comentario. 
